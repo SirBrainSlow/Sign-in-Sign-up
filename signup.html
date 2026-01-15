@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="login-container">
+        <div class="signin-link">
+            <h5>Already have an account?<a href="index.html" target="_blank">Sign in</a></h5>
+        </div>
+        <h2 class="signin-topic">Sign up for Github clone</h2>
+
+        <form method="post" action="#">
+            <button class="btn-social">
+                <i class="fa-brands fa-google"></i>
+                Continue with Google
+            </button>
+                
+            <button class="btn-social">
+                <i class="fa-brands fa-apple"></i>
+                Continue with Apple
+            </button>
+
+            <div class="divider">
+                <hr class="divider-line">
+                <span class="divider-text">or</span>
+            </div>
+
+            <label for="email">Email</label>
+            <input type="text" id="email" name="email" required placeholder="Email">
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required placeholder="Password">
+            <h5>Password should be at least 15 characters OR at least 8 characters including a number and a lowercase letter.</h5><br>
+
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" required placeholder="Username">
+            <h5>Username may only contain alphanumeric characters or single hyphens, and cannot begin or end with a hyphen.</h5><br>
+
+            <label for="Country/Region">Your Country/Region</label>
+            <select class="form-select" autocomplete="country" id="country" name="country">
+                <option>select Country/Region</option>
+                <option value="Bangkok">Thailand/Bangkok</option>
+                <option value="Nonthaburi">Thailand/Nonthaburi</option>
+                <option value="Samutprakarn">Thailand/Samutprakarn</option>
+                <option value="Chonburi">Thailand/Chonburi</option>
+                <option value="Phuket">Thailand/Phuket</option>
+                <option value="Alien">Somewhere</option>
+                <option value="Alien2">Alien</option>
+            </select>
+            <h5>For compliance reason, we're required to collect country information to send you occasional updates and announcements.</h5><br>
+
+            <label for="Preferences">Email Preferences</label>
+            <div class="checkbox">
+                <input type="checkbox" id="Preferences" name="checkbox" class="checkbox" text-align="left"><br>
+                <br><span>Receive occasional product updates and announcements.</span><br><br>
+            </div>
+
+            <button type="submit2">Create an account</button>
+            <h5>By creating an account, you agree to the <u class="silotest">Terms of Service</u>. For more information about Github privacy policies, see the <u class="silotest">Github clone's privacy policy</u>. We'll occasionally send you account related emails.</h5>
+            
+        </form>   
+
+
+
+    </div>
+
+
+
+
+</body>
+</html>
